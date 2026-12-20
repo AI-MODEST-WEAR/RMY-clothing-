@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>RMY HAUSA FASHION | Traditional Luxury</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">RMY<span>.</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Collection</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="cartOpen" class="cart-button">
+        Cart <span id="cartCount">0</span>
+      </button>
+      <button id="adminOpen" class="admin-button">Admin</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">TRADITION MEETS LUXURY</p>
+        <h1>Wear Your Culture.<br><span>Own Your Style.</span></h1>
+        <p>
+          Discover elegant Hausa traditional clothing,
+          carefully selected for style, comfort and quality.
+        </p>
+        <a href="#shop" class="gold-button">Explore Collection</a>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div class="category-heading">
+        <p class="eyebrow">OUR COLLECTION</p>
+        <h2>Traditional Elegance</h2>
+      </div>
+
+      <div class="category-list">
+        <button class="category-chip active" data-category="All">All</button>
+        <button class="category-chip" data-category="Babbar Riga">Babbar Riga</button>
+        <button class="category-chip" data-category="Kaftan">Kaftan</button>
+        <button class="category-chip" data-category="Shadda">Shadda</button>
+        <button class="category-chip" data-category="Hula">Hula</button>
+        <button class="category-chip" data-category="Other">Others</button>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="shop-heading">
+        <div>
+          <p class="eyebrow">MADE FOR YOUR STYLE</p>
+          <h2>Shop Our Collection</h2>
+        </div>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search products..."
+          aria-label="Search products"
+        >
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <p class="empty-message" id="emptyMessage">
+        No products found.
+      </p>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">WHO WE ARE</p>
+      <h2>FASHION MEETS QUALITY</h2>
+      <p>
+        RMY Hausa Fashion celebrates traditional Hausa clothing
+        with a modern touch. Our aim is to make cultural fashion
+        elegant, accessible and timeless.
+      </p>
+    </section>
+
+    <section class="contact-section">
+      <p class="eyebrow">NEED ASSISTANCE?</p>
+      <h2>Let's Talk About Your Style.</h2>
+      <p>Contact us through WhatsApp to ask about sizes, colours and orders.</p>
+      <button class="gold-button" id="contactWhatsApp">
+        Contact on WhatsApp
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">RMY<span>.</span></a>
+    <p>FASHION MEETS QUALITY</p>
+    <p>© <span id="year"></span> RMY Hausa Fashion. All rights reserved.</p>
+  </footer>
+
+  <!-- Shopping Cart -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-heading">
+      <h2>Your Cart</h2>
+      <button id="cartClose" class="close-button">&times;</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="cartTotal">₦0</strong>
+      </div>
+      <button id="checkoutButton" class="gold-button full-button">
+        Order on WhatsApp
+      </button>
+      <p class="small-note">
+        Your order will be sent to the store through WhatsApp.
+      </p>
+    </div>
+  </aside>
+
+  <!-- Admin Demo Panel -->
+  <div class="modal" id="adminModal">
+    <div class="modal-content">
+      <button class="close-button modal-close" id="adminClose">&times;</button>
+      <p class="eyebrow">STORE MANAGEMENT</p>
+      <h2>Add New Product</h2>
+
+      <form id="productForm">
+        <label for="productName">Product name</label>
+        <input id="productName" type="text" required>
+
+        <label for="productCategory">Category</label>
+        <select id="productCategory" required>
+          <option value="Babbar Riga">Babbar Riga</option>
+          <option value="Kaftan">Kaftan</option>
+          <option value="Shadda">Shadda</option>
+          <option value="Hula">Hula</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="productPrice">Price (₦)</label>
+        <input id="productPrice" type="number" min="1" required>
+
+        <label for="productImage">Product image URL</label>
+        <input
+          id="productImage"
+          type="url"
+          placeholder="https://example.com/image.jpg"
+        >
+
+        <label for="productDescription">Description</label>
+        <textarea id="productDescription" rows="3"></textarea>
+
+        <button type="submit" class="gold-button full-button">
+          Add Product
+        </button>
+      </form>
+
+      <p class="small-note">
+        This is a local demo admin panel, not a secure online admin account.
+      </p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
