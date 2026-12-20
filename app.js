@@ -12,7 +12,7 @@
 // Use country code 234 and remove the first zero.
 // Example format: 234XXXXXXXXXX
 
-const WHATSAPP_NUMBER = "234XXXXXXXXXX";
+const WHATSAPP_NUMBER = "234704 037 8599";
 
 
 // ========================================
